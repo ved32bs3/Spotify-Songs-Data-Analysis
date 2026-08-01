@@ -1,0 +1,1 @@
+Hey there, copilot, it is a pyhton project for the data analysis of the spotify-tracks-dataset-detailed.csv file. Here, pandas, matplotlib, seaborn and statsmodels libraries are used.
